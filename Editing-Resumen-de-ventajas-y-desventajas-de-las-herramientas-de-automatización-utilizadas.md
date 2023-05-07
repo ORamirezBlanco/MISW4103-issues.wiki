@@ -12,7 +12,10 @@
 * Herramienta poco madura para entornos de producción
 # Playwright
 ## Ventajas
-* Pendiente
+* Playwright posee una comunidad activa de desarrolladores por lo cual se ofrecen actualizaciones y soporte.
+* Posee una interfaz muy intuitiva y se puede ser utilizada en diferentes lenguajes de desarrollo como TypeScript, Python, JavaScript  y C#.
+* Permite probar una página web en varios navegadores.
+* Se puede utilizar en Windows, Linux y macOS.
 ## Desventajas
-* Pendiente
-
+* Ruta de aprendizaje elevada si no se tienen conocimientos previos en las tecnologías que involucra.
+* En ocasiones la ejecución de las pruebas toma mucho tiempo.
