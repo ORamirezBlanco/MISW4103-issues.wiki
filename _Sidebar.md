@@ -4,4 +4,5 @@
 - [(Semana 5) Kraken y Playwright / Ventajas - desventajas ](https://github.com/ORamirezBlanco/MISW4103-issues/wiki/Kraken-y-Playwright)
 #### Semana 6
 - [ Resemble JS y Backstop JS / Ventajas - desventajas ](https://github.com/ORamirezBlanco/MISW4103-issues/wiki/Resemble-JS-y-Backstop-JS)
+- [ Resultado pruebas ejecutadas ](https://uniandes-my.sharepoint.com/:u:/g/personal/o_ramirezb_uniandes_edu_co/EcRCUjPNuodEsTlvWba5-94BHRe-FNv_LMPuEDd4tTeRNA?e=HTklHA)
 - [ Video explicativo ](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/ETojXCiFUQRHhI2XS3La56QBvNq-QQFWmqEaQK45aZTdnQ?e=4PMbjf)
