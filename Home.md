@@ -7,3 +7,5 @@
 ## Semana 6
 
 ### [Resemble JS y Backstop JS / Ventajas - Desventajas](https://github.com/ORamirezBlanco/MISW4103-issues/wiki/Resemble-JS-y-Backstop-JS)
+
+### [ Video explicativo ](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/ETojXCiFUQRHhI2XS3La56QBvNq-QQFWmqEaQK45aZTdnQ?e=4PMbjf)
