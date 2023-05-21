@@ -1,5 +1,6 @@
 ### Menú
 #### Semana 7
+- [ Resemble JS y Backstop JS / Ventajas - desventajas ](https://github.com/ORamirezBlanco/MISW4103-issues/issues?q=Semana_7)
 
 #### Semana 6
 - [ Resemble JS y Backstop JS / Ventajas - desventajas ](https://github.com/ORamirezBlanco/MISW4103-issues/wiki/Resemble-JS-y-Backstop-JS)
