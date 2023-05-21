@@ -1,7 +1,7 @@
 # Entregables por semana
 ## Semana 7
 
-### [Reporte de defectos encontrados](https://github.com/ORamirezBlanco/MISW4103-issues/wiki/Resemble-JS-y-Backstop-JS)
+### [Reporte de defectos encontrados](https://github.com/ORamirezBlanco/MISW4103-issues/issues?q=Semana_7)
 
 ## Semana 6
 
