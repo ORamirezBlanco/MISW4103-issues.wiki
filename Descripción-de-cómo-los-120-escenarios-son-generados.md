@@ -1,5 +1,5 @@
 # Kraken
-En la herramienta kraken se implementaron las tres estrategias de generación de generación de dato: a-priori, pseudo y aleatorio.
+En la herramienta kraken se implementaron las tres estrategias de generación de generación de dato: pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio.
 
 Desde el archivo de configuración properties, se selecciona el nombre de la estrategia a ejecutar y la configuración requerida. Dejamos los ejemplos de los tres en variables renombradas, pero la que se considera es que tiene la clave "strategy".
 
