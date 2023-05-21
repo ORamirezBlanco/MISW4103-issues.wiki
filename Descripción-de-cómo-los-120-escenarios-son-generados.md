@@ -1,7 +1,13 @@
-* 
-* 
+# Kraken
+En la herramienta kraken se implementaron las tres estrategias de generación de generación de dato: a-priori, pseudo y aleatorio.
 
+Desde el archivo de configuración properties, se selecciona el nombre de la estrategia a ejecutar y la configuración requerida. Dejamos los ejemplos de los tres en variables renombradas, pero la que se considera es que tiene la clave "strategy".
 
+Para la estrategia a-priori, los datos se toman del archivo aPrioriData.json que fue generado con la herramienta Mockaroo.
+
+Para la estrategia pseudo, los datos se toman de un servicio web implementado en Mockaroo y la tuppla se selecciona al azar.
+
+Para la estrategia aleatorio, los datos se generan en forma individual cuando son requeridos con la biblioteca faker.
 
 # Playwright
 En el sistema Playwright se implementaron las tres estrategias de generación de datos, a-priori, pseudo y aleatorio.
