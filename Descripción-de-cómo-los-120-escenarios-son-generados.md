@@ -5,7 +5,7 @@ Desde el archivo de configuración `properties.json`, se selecciona el nombre de
 
 Para la estrategia a-priori, los datos se toman del archivo `aPrioriData.json` que fue generado con la herramienta Mockaroo.
 
-Para la estrategia pseudo, los datos se toman de un servicio web implementado en Mockaroo y la tupla se selecciona al azar.
+Para los datos pseudo, se creó una entidad de prueba en el sistema mokakoo y por medio de una llamada al api de mokakoo se optienen los datos.
 
 Para la estrategia aleatorio, los datos se generan en forma individual cuando son requeridos con la biblioteca fakerjs.
 
