@@ -5,9 +5,11 @@ Desde el archivo de configuración properties, se selecciona el nombre de la est
 
 Para la estrategia a-priori, los datos se toman del archivo aPrioriData.json que fue generado con la herramienta Mockaroo.
 
-Para la estrategia pseudo, los datos se toman de un servicio web implementado en Mockaroo y la tuppla se selecciona al azar.
+Para la estrategia pseudo, los datos se toman de un servicio web implementado en Mockaroo y la tupla se selecciona al azar.
 
-Para la estrategia aleatorio, los datos se generan en forma individual cuando son requeridos con la biblioteca faker.
+Para la estrategia aleatorio, los datos se generan en forma individual cuando son requeridos con la biblioteca fakerjs.
+
+Se construyeron 20 escenarios para kraken que se combinan con 3 estrategias, lo que da como resultado 60 posibles escenarios de pruebas.
 
 # Playwright
 En el sistema Playwright se implementaron las tres estrategias de generación de datos, a-priori, pseudo y aleatorio.
