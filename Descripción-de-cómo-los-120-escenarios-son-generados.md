@@ -24,4 +24,7 @@ Para los datos aleatorio, se utiliza el sistema fakerjs para la generación alea
 
 Se construyeron 10 escenarios adicionales para la validación de tamaños y tipos de datos.
 
-En total se están ejecutando 30 escenarios con tres estrategias de datos resultando 90 escenarios solo para Playwright.
+En total se están ejecutando 30 escenarios con tres estrategias de datos resultando 90 escenarios.
+
+# Escenarios
+Entre las estrategias realizadas con Kraken 20 y playwright 30 se tienen 50 escenarios por 3 estrategias de generación de datos, en total 150 escenarios de pruebas.
