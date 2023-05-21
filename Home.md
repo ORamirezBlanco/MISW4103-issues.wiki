@@ -1,7 +1,7 @@
 # Entregables por semana
 ## Semana 7
 
-### [Descripción de cómo los 120 escenarios son generados](https://github.com/ORamirezBlanco/MISW4103-issues/issues?q=Semana_7)
+### [Descripción de cómo los 120 escenarios son generados](https://github.com/ORamirezBlanco/MISW4103-issues/wiki/Descripci%C3%B3n-de-c%C3%B3mo-los-120-escenarios-son-generados)
 
 ##
 
